@@ -4,34 +4,43 @@
     <meta charset="UTF-8">
     <title>Sonic | Kim MinJun</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sonic.css">
     <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <a href="#"class="logo" >sonic</a>
-
+    <!--header-->
+    <header>
+        <nav>
             <ul>
-                <li><a href="#">sonic</a></li>
-                <li><a href="friends.html">friends</a></li>
-                <li><a href="#">photos</a></li>
-                <li><a href="#">videos</a></li>
-                <li><a href="#">about</a></li>
+                <a href="index.html">Home</a>
+                <a href="friends.html">Characters</a>
+                <a href="about.html">About</a>
             </ul>
-        </header>
-        <div class="content">
-            <h2>SONIC THE HEDGEHOG</h2>
+        </nav>
+    </header>
+
+    <!--hero section-->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>SONIC THE HEDGEHOG</h1>
             <p>
-                Dive into the vibrant universe of Sonic and 
-                his incredible friends! Explore detailed profiles, 
-                thrilling adventures, and iconic moments of the 
-                fastest hero and his allies as they race to save 
+                Dive into the vibrant universe of Sonic and
+                his incredible friends! Explore detailed profiles,
+                thrilling adventures, and iconic moments of the
+                fastest hero and his allies as they race to save
                 the world from Dr. Eggman.
             </p>
-            <button> <a href="friends.html"> click here </a></button>
+            <div class="hero-buttons">
+                <button class="btn-primary"><a href="friends.html">Explore Characters</a></button>
+                <button class="btn-secondary"><a href="about.html">Learn More</a></button>
+            </div>
         </div>
-    
-    </div>
+        <div class="sonic-avatar">
+            <img src="img/Sonic_the_Hedgehog.png" alt="Sonic the Hedgehog 3D Avatar">
+        </div>
+    </section>
+
+    <!--parallax background-->
+    <div class="parallax-bg"></div>
 </body>
 </html>
